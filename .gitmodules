@@ -1,3 +1,6 @@
 [submodule "bob-pr-orchestrator"]
 	path = bob-pr-orchestrator
 	url = https://github.com/ZaherOsman-IBM/BOB-PR-ORCHESTRATOR.git
+[submodule "projeto_teste_bob"]
+	path = projeto_teste_bob
+	url = /Users/zaherosman/Documents/BOB-A-THON/BOB-CRAZY/projeto_teste_bob
