@@ -1,0 +1,3 @@
+[submodule "bob-pr-orchestrator"]
+	path = bob-pr-orchestrator
+	url = https://github.com/ZaherOsman-IBM/BOB-PR-ORCHESTRATOR.git
